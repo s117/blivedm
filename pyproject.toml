@@ -31,9 +31,9 @@ classifiers = [
     "Topic :: Software Development :: Libraries",
 ]
 dependencies = [
-    "aiohttp~=3.9.0",
-    "Brotli~=1.1.0",
-    "yarl~=1.9.3",
+    "aiohttp (>=3.9.0,<3.10.0)",
+    "brotli (>=1.1.0,<1.2.0)",
+    "yarl (>=1.9.3,<1.10.0)",
 ]
 
 [project.urls]
@@ -44,3 +44,34 @@ Issues = "https://github.com/xfgryujk/blivedm/issues"
 [tool.pdm]
 version = {source = "file", path = "blivedm/__init__.py"}
 distribution = true
+
+
+[tool.poetry]
+name = "blivedm"
+version = "0.0.1"
+description = "Python获取bilibili直播弹幕的库，使用WebSocket协议"
+authors = ["xfgryujk <xfgryujk@126.com>"]
+license = "Other/Proprietary License"
+repository = "https://github.com/xfgryujk/blivedm"
+readme = "README.md"
+keywords = ["bilibili", "bilibili-live", "danmaku"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Framework :: AsyncIO",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Libraries",
+]
+packages = [
+    { include = "blivedm"}
+]
