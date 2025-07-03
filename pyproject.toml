@@ -48,7 +48,7 @@ distribution = true
 
 [tool.poetry]
 name = "blivedm"
-version = "0.0.1"
+version = "0.0.2"
 description = "Python获取bilibili直播弹幕的库，使用WebSocket协议"
 authors = ["xfgryujk <xfgryujk@126.com>"]
 license = "Other/Proprietary License"
